@@ -3,10 +3,9 @@ import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
 
 // https://vite.dev/config/
-// The base path must match the GitHub Pages repository name.
-// The site is hosted at https://vishaaaaalll.github.io/Netflix-Version-2/
+// The site is hosted at the domain root (Netlify), so the base path is '/'.
 export default defineConfig({
-  base: '/Netflix-Version-2/',
+  base: '/',
   plugins: [react()],
   resolve: {
     alias: {
